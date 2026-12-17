@@ -1,0 +1,188 @@
+%-------------------------
+% Resume in LaTeX
+% Template: Jake Gutierrez (https://github.com/jakegut/resume), MIT License
+% Based off of: https://github.com/sb2nov/resume
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margini
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Stile dei titoli di sezione
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% PDF leggibile dai sistemi ATS
+\pdfgentounicode=1
+
+% Link sottolineati
+\usepackage[normalem]{ulem}
+\let\OldHref\href
+\renewcommand{\href}[2]{\OldHref{#1}{\uline{#2}}}
+
+%-------------------------
+% Macro (non serve modificarle)
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+
+% {Organizzazione}{Luogo}{Ruolo o titolo}{Date}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% {Titolo progetto | tecnologie}{Data}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%=========================================
+%  IL TUO CV INIZIA QUI
+%=========================================
+\begin{document}
+
+%----------INTESTAZIONE----------
+\begin{center}
+  \textbf{\Huge \scshape Cristian Cirje} \\ \vspace{3pt}
+  \small
+  Rome, Italy $|$
+  \href{mailto:cirjecristian2@gmail.com}{cirjecristian2@gmail.com} $|$
+  EU citizen (Italian, Romanian) \\ \vspace{1pt}
+  \href{https://github.com/CCristiann}{github.com/CCristiann} $|$
+  \href{https://linkedin.com/in/cristiancirje}{linkedin.com/in/cristiancirje} $|$
+  \href{https://ccristiann.dev}{ccristiann.dev}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Roma Tre University}{Rome, Italy}
+    {BSc in Computer Engineering and Artificial Intelligence}{Sep 2025 -- expected 2028}
+    \resumeItemListStart
+      \resumeItem{Curriculum: Artificial Intelligence and Machine Learning.}
+      \resumeItem{GPA: 28.5/30 ($\approx$3.8/4.0).}
+      \resumeItem{Coursework: Databases, Object-Oriented Programming, Algorithms and Data Structures, Computer Architecture, Machine Learning, Deep Learning and Generative Models, Probability and Statistics.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {ITC Vincenzo Arangio Ruiz}{Rome, Italy}
+    {High School Diploma in Computer Science and Telecommunications, 100/100 with honours}{Sep 2020 -- Jul 2025}
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {AI Kosmo}{Rome, Italy (Remote)}
+    {Full-Stack Developer}{Sep 2025 -- Oct 2025}
+    \resumeItemListStart
+      \resumeItem{Built features for Kosmo Cloud, the management dashboard sold to hotel clients, on the production codebase and in response to client support tickets.}
+      \resumeItem{Maintained the backend of the AI assistant that hotels use to talk with their guests, part of a product spanning chat, voice and in-room channels.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Freelance}{Rome, Italy (Remote)}
+    {Software Engineer \& Project Lead}{Jun 2024 -- Present}
+    \resumeItemListStart
+      \resumeItem{Build websites and web applications for small businesses, from requirements to production deployment, in a team of two engineers and a digital-marketing specialist.}
+      \resumeItem{Leading the new e-commerce platform for \href{https://pierremantoux.com}{pierremantoux.com}, an Italian hosiery brand, including a migration of domains, DNS and email planned for zero downtime, with a rollback path.}
+      \resumeItem{Lead client meetings to gather requirements and turn business needs into technical specifications, project scope and delivery milestones.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+% Ogni progetto: {\href{link}{\textbf{nome}} | \emph{tecnologie}}{date}, poi i punti
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\href{https://geniushub.it}{\textbf{GeniusHub}} $|$ \emph{Next.js, TypeScript}}{Jun 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Platform for Italian university students that brings together study tools, a social space and career guidance (CV builder, personal websites), with over 6,000 registered users.}
+      \resumeItem{Built by a small team in partnership with university student representative groups; I lead the whole technical side, from architecture to the app features, such as chat over study materials with answers that cite their sources.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/CCristiann/picoforge}{\textbf{picoforge}} $|$ \emph{C, Metal}}{Jul 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Built an LLM inference engine for Apple Silicon from scratch in C and Metal, with no ML framework or third-party library. It runs mixture-of-experts models larger than unified memory on a 64 GB MacBook Pro: a 137 GiB model at 33--48 tokens/s and Qwen4 35B A3B at 54--74 tokens/s.}
+      \resumeItem{Implemented mixed-precision quantization (4-bit routed experts, 8-bit dense layers) that keeps Qwen4 35B A3B within 0.077 KL divergence of the BF16 reference (perplexity 10.47 vs 10.30); speculative decoding adds a further 1.4$\times$ on code generation.}
+      \resumeItem{Validated each model architecture and GPU kernel against an independent reference implementation; the engine is exposed through an OpenAI- and Anthropic-compatible HTTP server, a terminal chat and a coding agent.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/CCristiann/study}{\textbf{study}} $|$ \emph{Rust}}{Dec 2026 -- Present}
+    \resumeItemListStart
+      \resumeItem{Command-line tool that organises study materials by subject and serves them to AI clients (Claude, Gemini CLI) through an MCP server.}
+      \resumeItem{A SQLite full-text index over PDFs (with on-device OCR for scans), Word, Markdown and subtitles lets the AI search, read and cite them by page, section or timestamp.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\href{https://github.com/CCristiann/mars-terrain-segmentation}{\textbf{Mars Terrain Segmentation}} $|$ \emph{Python, PyTorch}}{Nov 2026}
+    \resumeItemListStart
+      \resumeItem{U-Net with a ResNet-34 encoder that labels Mars rover images as soil, bedrock, sand or big rock: 0.81 mIoU on the expert-labelled AI4Mars test set, up from 0.78 after a controlled ablation of loss and class weights.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Programming languages}{: C, Python, TypeScript, JavaScript, SQL} \\
+    \textbf{AI and ML}{: PyTorch, LLM inference, model evaluation} \\
+    \textbf{Web}{: Next.js, React, Node.js, REST APIs} \\
+    \textbf{Databases}{: PostgreSQL, MongoDB, Redis} \\
+    \textbf{Tools and cloud}{: Git, AWS S3, AI coding agents} \\
+    \textbf{Certification}{: \href{https://www.udemy.com/certificate/UC-e563de26-7863-427f-82fd-5075c3c39752}{Python Data Structures \& Algorithms} (Udemy, Sep 2026)} \\
+    \textbf{Languages}{: Italian (native), English (professional working proficiency), Romanian (beginner)}
+  }}
+\end{itemize}
+
+\end{document}
